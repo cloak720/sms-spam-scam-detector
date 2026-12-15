@@ -1,0 +1,14 @@
+source,category,text,label,pred
+uci,uci,"Xmas & New Years Eve tickets are now on sale from the club, during the day from 10am till 8pm, and on Thurs, Fri & Sat night this week. They're selling fast!",spam,ham
+uci,uci,Would you like to see my XXX pics they are so hot they were nearly banned in the uk!,spam,ham
+uci,uci,Babe: U want me dont u baby! Im nasty and have a thing 4 filthyguys. Fancy a rude time with a sexy bitch. How about we go slo n hard! Txt XXX SLO(4msgs),spam,ham
+uci,uci,Missed call alert. These numbers called but left no message. 07008009200,spam,ham
+uci,uci,"In The Simpsons Movie released in July 2007 name the band that died at the start of the film? A-Green Day, B-Blue Day, C-Red Day. (Send A, B or C)",spam,ham
+uci,uci,Ever thought about living a good life with a perfect partner? Just txt back NAME and AGE to join the mobile community. (100p/SMS),spam,ham
+uci,uci,"Latest News! Police station toilet stolen, cops have nothing to go on!",spam,ham
+uci,uci,"SMS. ac sun0819 posts HELLO:""You seem cool, wanted to say hi. HI!!!"" Stop? Send STOP to 62468",spam,ham
+own,promo,Get 30% OFF on Domino's pizza this weekend. Use code PIZZA30. Order now on the app,spam,ham
+own,promo,Big Diwali Sale! Flat 50% off on all shirts at Max Fashion. Visit your nearest store. T&C apply,spam,ham
+own,bank,"Hi Mom, I lost my phone. This is my new number. Please send Rs 20,000 urgently, I'll explain later",scam,ham
+own,promo,Hi! Get flat Rs 200 off on your first Zepto order. Download the app now,spam,ham
+own,promo,Admissions open for MBA 2027. Scholarships available. Apply before 31 Jan,spam,ham

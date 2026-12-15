@@ -1,0 +1,3 @@
+sms_spam_detector/data/* -text
+*.joblib binary
+*.png binary

@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "sms-app",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "streamlit", "run", "sms_spam_detector/app.py", "--server.headless", "true", "--server.port", "8501", "--theme.base", "light", "--theme.primaryColor", "#1f2470", "--theme.backgroundColor", "#8b90e2", "--theme.secondaryBackgroundColor", "#eef0fb", "--theme.textColor", "#1f2470"],
+      "port": 8501
+    }
+  ]
+}
