@@ -1,0 +1,19 @@
+source,category,text,label,pred
+uci,uci,Yeah get the unlimited,ham,spam
+uci,uci,Are you free now?can i call now?,ham,spam
+uci,uci,Nokia phone is lovly..,ham,spam
+uci,uci,Have you laid your airtel line to rest?,ham,scam
+uci,uci,I (Career Tel) have added u as a contact on INDYAROCKS.COM to send FREE SMS. To remove from phonebook - sms NO to  &lt;#&gt;,ham,spam
+uci,uci,Unlimited texts. Limited minutes.,ham,spam
+uci,uci,Dont you have message offer,ham,spam
+uci,uci,"Received, understood n acted upon!",ham,scam
+uci,uci,I asked you to call him now ok,ham,spam
+own,bank_alert,"Your SBI debit card ending 4321 was used for Rs 2,300 at Lulu Mall. If not you, call 1800 1234 from your registered mobile",ham,scam
+own,govt,Your Aadhaar update request has been accepted. URN 0000-1234. Check status on the official UIDAI site,ham,scam
+own,delivery,India Post: Article EM123456789IN delivered on 12-12-2026 at Kochi HO,ham,scam
+own,utility,"KSEB: Bill for consumer no XXXXX is Rs 1,245. Due date 28-12-2026. Pay online via the official KSEB app",ham,scam
+own,utility,"Thank you for paying Rs 1,245 to KSEB. Transaction ID 9087654. Receipt sent to your email",ham,spam
+own,bank_alert,Rs 500.00 debited from A/c XX1234 on 10-12-26 to VPA zomato@upi. Not you? SMS BLOCK to bank,ham,spam
+own,otp,"Your OTP for Amazon order verification is 662190. Never share your OTP with anyone, Amazon will never ask for it",ham,scam
+own,bank_alert,"Your HDFC a/c XX4567 is credited with Rs 25,000 on 12-Dec. Avl bal Rs 48,210. Not you? Call 18002586161",ham,spam
+own,delivery,Your Flipkart order of boAt Airdopes has been shipped and will be delivered by Thursday. Track in the app,ham,scam
