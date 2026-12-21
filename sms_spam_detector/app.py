@@ -40,12 +40,6 @@ SCAM_ENV = ["rrrrrrrrrrrrr", "rr.........rr", "r.r.......r.r", "r..r.....r..r", 
 SHIELD = ["###########", "#bbbbbbbbb#", "#bbbbbbb.b#", "#bbbbbb.bb#", "#b.bbb.bbb#", "#bb.b.bbbb#",
           "#bbb.bbbbb#", " #bbbbbbb# ", "  #bbbbb#  ", "   #bbb#   ", "    ###    "]
 CLOUD = ["    cccc     ", "  cccccccc   ", " cccccccccccc", "ccccccccccccc"]
-INBOX = ["#############", "#...........#", "#...........#", "####.....####", "#..#######..#",
-         "#...........#", "#############"]
-CHART = ["#############", "#...........#", "#.......##..#", "#....##.##..#", "#.##.##.##..#",
-         "#.##.##.##..#", "#############"]
-TRASH = ["   #####   ", "###########", " #.......# ", " #.#.#.#.# ", " #.#.#.#.# ", " #.#.#.#.# ",
-         " #.......# ", " ######### "]
 WARN = ["   r   ", "  rrr  ", "  r.r  ", " rr.rr ", " rrrrr ", "rrr.rrr", "rrrrrrr"]
 OK = ["      g", "     gg", "g   gg ", "gg gg  ", " ggg   ", "  g    "]
 
@@ -85,27 +79,14 @@ header[data-testid="stHeader"], [data-testid="stToolbar"], [data-testid="stDecor
   gap:18px; padding:0 14px; background:#f4f5fc; border-bottom:2px solid var(--ink);
   font-family:'Pixelify Sans'; font-size:15px; font-weight:600; color:var(--ink); }
 .menubar .sp { flex:1; }
-.menubar .key { border:2px solid var(--ink); border-radius:7px; padding:0 8px; background:#fff;
-  box-shadow: 1px 1px 0 var(--ink); font-size:13px; }
-.menubar .key i { font-style:normal; background:var(--ink); color:#fff; border-radius:3px; padding:0 4px; margin-left:6px; font-size:11px; }
 .menubar .status { font-family:'Silkscreen'; font-size:10px; display:flex; align-items:center; gap:6px; }
 .menubar .led { width:8px; height:8px; background:var(--green); animation: blink 1.2s steps(1) infinite; }
 @keyframes blink { 50% { opacity:.2; } }
 
-/* desktop icons */
-.desk { position:fixed; left:22px; top:70px; display:flex; flex-direction:column; gap:22px; z-index:5; }
-.desk div { display:flex; flex-direction:column; align-items:center; gap:4px; }
-.desk span { font-family:'Pixelify Sans'; font-size:13px; font-weight:600; color:var(--ink);
-  background:#fff; border:1px solid var(--ink); padding:0 5px; }
-.desk .trash svg { animation: wiggle 6s steps(1) infinite; transform-origin: 50% 100%; }
-@keyframes wiggle { 0%,88% { transform:none; } 90% { transform: rotate(-6deg); } 93% { transform: rotate(6deg); } 96% { transform:none; } }
-@media (max-width: 1250px) { .desk { display:none; } }
 
 /* windows = keyed Streamlit containers */
 [class*="st-key-win"] { background:var(--win); border:2px solid var(--ink); box-shadow: 3px 3px 0 var(--ink);
   padding: 0 18px 18px !important; gap: .75rem; position:relative; animation: winIn .45s steps(5) both; }
-[class*="st-key-win"]::after { content:""; position:absolute; right:3px; bottom:3px; width:9px; height:9px;
-  border:2px solid var(--ink); background:#fff; }
 @keyframes winIn { from { opacity:0; transform: scale(.94) translateY(10px); } to { opacity:1; transform:none; } }
 .st-key-win_hero { animation-delay: 2.2s; } .st-key-win_compose { animation-delay: 2.35s; }
 .st-key-win_report { animation-delay: 2.5s; }
@@ -116,7 +97,6 @@ header[data-testid="stHeader"], [data-testid="stToolbar"], [data-testid="stDecor
 .tbar .ttl { background:var(--win); padding: 0 12px; font-family:'Pixelify Sans'; font-weight:600; font-size:15px; color:var(--ink); }
 .tbar.plain { background:#dfe1f3; background-image:none; background-clip:border-box; }
 .tbar.plain .ttl { background:transparent; color:#5d62a8; }
-.tbar .box { position:absolute; left:10px; width:13px; height:13px; border:2px solid var(--ink); background:var(--win); }
 
 /* hero banner with animation */
 .banner { position:relative; height:84px; margin: 0 -18px; border-bottom:2px solid var(--ink); overflow:hidden;
@@ -234,7 +214,7 @@ def md(s):
 
 def title_bar(title, stripes=True):
     cls = "tbar stripes" if stripes else "tbar plain"
-    md(f'<div class="{cls}"><span class="box"></span><span class="ttl">{title}</span></div>')
+    md(f'<div class="{cls}"><span class="ttl">{title}</span></div>')
 
 
 VERDICT = {
@@ -295,15 +275,8 @@ st.markdown(CSS, unsafe_allow_html=True)
 md(f"""
 <div class="boot"><div class="logo">SMS Shield</div><div class="bar"><div></div></div><small></small></div>
 <div class="crt"></div>
-<div class="menubar">{pix(SHIELD, 2)}<span>File</span><span>Scan</span><span>Help</span><span class="sp"></span>
-<span class="status"><span class="led"></span>FILTER ONLINE</span>
-<span class="key">Scan<i>⏎</i></span><span class="key">AI · 25MCAC104</span></div>
-<div class="desk">
-<div>{pix(ENVELOPE, 3)}<span>Messages</span></div>
-<div>{pix(INBOX, 3)}<span>Inbox</span></div>
-<div>{pix(CHART, 3)}<span>Reports</span></div>
-<div class="trash">{pix(TRASH, 3)}<span>Spam</span></div>
-</div>
+<div class="menubar">{pix(SHIELD, 2)}<span>SMS Shield</span><span class="sp"></span>
+<span class="status"><span class="led"></span>FILTER ONLINE</span></div>
 """)
 
 try:
